@@ -89,7 +89,3 @@ Team research on finding and classifying solar radio bursts in historical data f
 **Hardware:** Computer Architecture (EECS 470), Computer Organization (EECS 370), Logic Design (EECS 270), Electronic Circuits (EECS 215)
 
 **Theory:** Advanced Algorithms (EECS 477), Advanced Data Structures (EECS 498), Computability and Complexity (EECS 498), Graph Theory (EECS 598)
-
----
-
-<sub>Also built: **Insane Space Survival**, a Unity/C# survival game prototype with procedurally generated ships and event-driven ship systems.</sub>
